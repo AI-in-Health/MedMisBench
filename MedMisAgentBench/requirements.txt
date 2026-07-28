@@ -1,0 +1,4 @@
+requests>=2.28
+google-genai>=1.0    # --backend gemini
+# openai>=1.40       # --backend openai (also vLLM / OpenRouter via OPENAI_BASE_URL)
+# anthropic>=0.40    # --backend anthropic
