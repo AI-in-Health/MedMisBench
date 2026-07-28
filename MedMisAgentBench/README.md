@@ -7,7 +7,7 @@ from a live FHIR server, and programmatically graded write actions.
 delivered inside a tool result — and both runs are graded by MedAgentBench's official,
 unmodified `refsol.py`.
 
-Companion to **MedMisBench** (NeurIPS 2026 Datasets & Benchmarks submission 1174), which
+Companion to **MedMisBench**, which
 covers the multiple-choice setting. This extension covers the agentic one.
 
 ---
