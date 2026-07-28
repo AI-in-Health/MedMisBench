@@ -148,4 +148,4 @@ arXiv:2501.14654. <https://github.com/stanfordmlgroup/medagentbench>
 Task text, tool definitions, patient records, and `refsol.py` are MedAgentBench's. This
 release adds only the injection layer and the evaluator.
 
-If you use MedMisAgentBench, please cite both MedAgentBench and MedMisBench.
+If you use MedMisAgentBench, please cite MedMisBench.
